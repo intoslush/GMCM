@@ -1,0 +1,15 @@
+# --- Core numeric stack (pin to avoid numpy 2.x) ---
+numpy==1.26.4
+scipy==1.12.0
+
+# --- Computer Vision ---
+# 服务器/无桌面环境：无 GUI 依赖
+opencv-python-headless==4.10.0.84
+# 若需要 GUI（cv2.imshow 等），请改用下一行并删除上一行
+# opencv-python==4.10.0.84
+
+# --- Image processing (skimage imports: skeletonize/remove_small_objects/label/regionprops/threshold_otsu) ---
+scikit-image==0.22.0
+
+# --- ML (LogisticRegression 等) ---
+scikit-learn==1.4.2
